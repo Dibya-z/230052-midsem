@@ -1,0 +1,165 @@
+{
+  "student_metadata": {
+    "name": "Dibyajyoti Behera",
+    "roll_number": "230052",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part A",
+    "submission_date": "2026-03-02"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "provider": "OpenAI"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-01",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Initial exploration of allowed paper topics",
+      "prompt": "Based on the exam instructions, what kinds of classical machine learning papers are allowed for Part A?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Helped me understand that only classical methods like SVM, GMM, and ARIMA are allowed, and that deep learning or survey papers are disallowed.",
+      "student_verification": "I cross-checked this understanding by carefully re-reading the Part A instructions in the exam PDF.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-01",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Shortlisting candidate papers under the 2009–2012 constraint",
+      "prompt": "Suggest classical ML papers (SVM, GMM, ARIMA) published between 2009–2012 in CORE A* venues that could be feasible for student-level reproduction.",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Provided an initial shortlist of candidate papers that satisfied the year and venue constraints.",
+      "student_verification": "I manually checked publication years and venues for each suggested paper using official conference proceedings and author webpages.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-01",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Eliminating unsuitable papers",
+      "prompt": "Which shortlisted papers should I avoid due to heavy computation requirements or unclear reproducibility?",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Helped identify papers that relied on large-scale infrastructure or complex setups that would be risky for Part B.",
+      "student_verification": "I verified this by reading the experimental sections of those papers and checking whether GPU-scale computation or proprietary datasets were required.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 4,
+      "date": "2026-03-01",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Comparing SVM and GMM options",
+      "prompt": "Between SVM-based and GMM-based papers, which category is generally easier to reproduce and explain in a proctored exam setting?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Clarified that SVM optimization papers are typically easier to reason about and explain than probabilistic GMM variants.",
+      "student_verification": "I validated this by reflecting on my own comfort with convex optimization and by reviewing lecture notes on SVMs and GMMs.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 5,
+      "date": "2026-03-01",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Understanding the selected paper’s structure",
+      "prompt": "Explain the structure of the paper 'COFFIN: A Computational Framework for Linear SVMs' and its main technical contribution.",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Helped break down the paper into motivation, method, and experimental sections, making the core idea easier to follow.",
+      "student_verification": "I re-read the introduction and methodology sections of the paper to confirm the stated contribution.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 6,
+      "date": "2026-03-01",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Rubric compliance verification",
+      "prompt": "Evaluate whether the COFFIN paper satisfies each rubric item from the exam PDF.",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Provided a structured checklist aligned with the rubric rows, which I then verified independently.",
+      "student_verification": "I verified the venue (ICML), year (2010), and method alignment (linear SVM) using the official ICML proceedings and the paper PDF.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 7,
+      "date": "2026-03-01",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Feasibility analysis for Part B experiments",
+      "prompt": "Can the COFFIN framework be reproduced meaningfully using small public or synthetic datasets on a CPU-only machine?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Confirmed that the framework is dataset-agnostic and that simplified experiments are acceptable.",
+      "student_verification": "I checked the experimental design and ensured that optimization behavior can be demonstrated without large-scale data.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 8,
+      "date": "2026-03-01",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Assessing Part C explainability and limitations",
+      "prompt": "What assumptions and limitations of the COFFIN approach should I be prepared to explain in Part C?",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Highlighted discussion points related to linearity assumptions, scalability trade-offs, and cases where kernel methods may be preferable.",
+      "student_verification": "I confirmed these points by comparing COFFIN with kernel SVMs discussed in lectures.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 9,
+      "date": "2026-03-01",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Final decision validation",
+      "prompt": "Is this paper a safe and defensible choice for Parts B and C despite its original large-scale experimental demonstrations?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Reinforced confidence that simplified experiments preserve the core ideas and are acceptable under the rubric.",
+      "student_verification": "I ensured that my planned experiments focus on optimization behavior rather than dataset scale.",
+      "confidence_level": 5
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 5,
+      "prompt": "Explain the structure of the paper 'COFFIN: A Computational Framework for Linear SVMs' and its main technical contribution.",
+      "why_important": "This helped me clearly understand what the paper actually contributes and what needs to be reproduced and explained."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 6,
+      "prompt": "Evaluate whether the COFFIN paper satisfies each rubric item from the exam PDF.",
+      "why_important": "Ensured that the paper fully complied with venue, year, and method constraints before final submission."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 7,
+      "prompt": "Can the COFFIN framework be reproduced meaningfully using small public or synthetic datasets?",
+      "why_important": "Confirmed feasibility for Part B without relying on large-scale infrastructure."
+    },
+    {
+      "rank": 4,
+      "interaction_id": 8,
+      "prompt": "What assumptions and limitations of the COFFIN approach should I be prepared to explain in Part C?",
+      "why_important": "Helped identify key discussion points and potential failure cases for the proctored explanation."
+    },
+    {
+      "rank": 5,
+      "interaction_id": 4,
+      "prompt": "Between SVM-based and GMM-based papers, which category is generally easier to reproduce and explain?",
+      "why_important": "Guided the final decision toward a paper that matches my strengths and the exam format."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Part A.",
+    "understanding_acknowledged": true,
+    "signature": "Dibyajyoti Behera",
+    "date": "2026-03-02"
+  }
+}
