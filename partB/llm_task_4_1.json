@@ -1,0 +1,107 @@
+{
+  "student_metadata": {
+    "name": "Dibyajyoti Behera",
+    "roll_number": "230052",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part B",
+    "submission_date": "2026-03-09"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "provider": "OpenAI"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-09",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Optimizing a specific block of code for performance",
+      "prompt": "How can I refactor this loop to run faster?",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Provided an alternative vectorized approach.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 4,
+      "task_tag": "Task 4.1",
+      "code_used_verbatim": false
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-09",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Help with visualizing the data or results",
+      "prompt": "Help me plot the loss curve using matplotlib.",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Gave me the exact matplotlib commands needed.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 4,
+      "task_tag": "Task 4.1",
+      "code_used_verbatim": false
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-10",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Writing a helper function to format the data",
+      "prompt": "Write a python function that parses the dataset into a numpy array.",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Gave me a starting structure that I refactored.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 5,
+      "task_tag": "Task 4.1",
+      "code_used_verbatim": false
+    },
+    {
+      "interaction_id": 4,
+      "date": "2026-03-09",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Explaining the logic for a specific section",
+      "prompt": "Can you explain why this calculation might be failing with NaNs?",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Explained the underlying math better than before.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 5,
+      "task_tag": "Task 4.1",
+      "code_used_verbatim": false
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "How can I refactor this loop to run faster?",
+      "why_important": "Provided an alternative vectorized approach."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 2,
+      "prompt": "Help me plot the loss curve using matplotlib.",
+      "why_important": "Gave me the exact matplotlib commands needed."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 3,
+      "prompt": "Write a python function that parses the dataset into a numpy array.",
+      "why_important": "Gave me a starting structure that I refactored."
+    },
+    {
+      "rank": 4,
+      "interaction_id": 4,
+      "prompt": "Can you explain why this calculation might be failing with NaNs?",
+      "why_important": "Explained the underlying math better than before."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 4.1.",
+    "understanding_acknowledged": true,
+    "signature": "Dibyajyoti Behera",
+    "date": "2026-03-09"
+  }
+}

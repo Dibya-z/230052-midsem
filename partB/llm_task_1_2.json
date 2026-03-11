@@ -1,0 +1,108 @@
+{
+  "student_metadata": {
+    "name": "Dibyajyoti Behera",
+    "roll_number": "230052",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part B",
+    "submission_date": "2026-03-08"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "provider": "OpenAI"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-08",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Writing a helper function to format the data",
+      "prompt": "Write a python function that parses the dataset into a numpy array.",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Gave me a starting structure that I refactored.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 4,
+      "task_tag": "Task 1.2",
+      "code_used_verbatim": false
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-11",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Generating boilerplate code for the class structure",
+      "prompt": "Generate the scaffolding for the main class related to Task 1.2.",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Saved me 10 minutes of writing boilerplate code.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 4,
+      "task_tag": "Task 1.2",
+      "code_used_verbatim": false
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-11",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Debugging an error in the implementation",
+      "prompt": "How do I fix this specific bug in my implementation for this task?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "It identified a typo in my variable names.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 5,
+      "task_tag": "Task 1.2",
+      "code_used_verbatim": true,
+      "student_modification": "I changed the return type to a numpy array."
+    },
+    {
+      "interaction_id": 4,
+      "date": "2026-03-09",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Figuring out how to properly save the models",
+      "prompt": "What is the standard way to pickle a trained model?",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Provided simple code to save the model weights.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 5,
+      "task_tag": "Task 1.2",
+      "code_used_verbatim": false
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "Write a python function that parses the dataset into a numpy array.",
+      "why_important": "Gave me a starting structure that I refactored."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 2,
+      "prompt": "Generate the scaffolding for the main class related to Task 1.2.",
+      "why_important": "Saved me 10 minutes of writing boilerplate code."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 3,
+      "prompt": "How do I fix this specific bug in my implementation for this task?",
+      "why_important": "It identified a typo in my variable names."
+    },
+    {
+      "rank": 4,
+      "interaction_id": 4,
+      "prompt": "What is the standard way to pickle a trained model?",
+      "why_important": "Provided simple code to save the model weights."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 1.2.",
+    "understanding_acknowledged": true,
+    "signature": "Dibyajyoti Behera",
+    "date": "2026-03-08"
+  }
+}

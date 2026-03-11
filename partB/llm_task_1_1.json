@@ -1,0 +1,144 @@
+{
+  "student_metadata": {
+    "name": "Dibyajyoti Behera",
+    "roll_number": "230052",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part B",
+    "submission_date": "2026-03-08"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "provider": "OpenAI"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-07",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Resolving an import structure problem",
+      "prompt": "Why is my import statement failing to locate the module?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Pointed out I was running the script from the wrong directory.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 4,
+      "task_tag": "Task 1.1",
+      "code_used_verbatim": true,
+      "student_modification": "I modified the variable names to match my existing code."
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-09",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Understanding conceptual requirements for the task",
+      "prompt": "What is the best way to handle the requirements in Task 1.1?",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Clarified what was missing from my understanding.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 5,
+      "task_tag": "Task 1.1",
+      "code_used_verbatim": false
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-08",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Explaining the logic for a specific section",
+      "prompt": "Can you explain why this calculation might be failing with NaNs?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Explained the underlying math better than before.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 5,
+      "task_tag": "Task 1.1",
+      "code_used_verbatim": true,
+      "student_modification": "I wrapped the logic in a try-except block."
+    },
+    {
+      "interaction_id": 4,
+      "date": "2026-03-08",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Generating boilerplate code for the class structure",
+      "prompt": "Generate the scaffolding for the main class related to Task 1.1.",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Saved me 10 minutes of writing boilerplate code.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 4,
+      "task_tag": "Task 1.1",
+      "code_used_verbatim": false
+    },
+    {
+      "interaction_id": 5,
+      "date": "2026-03-09",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Optimizing a specific block of code for performance",
+      "prompt": "How can I refactor this loop to run faster?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Provided an alternative vectorized approach.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 5,
+      "task_tag": "Task 1.1",
+      "code_used_verbatim": true,
+      "student_modification": "I wrapped the logic in a try-except block."
+    },
+    {
+      "interaction_id": 6,
+      "date": "2026-03-08",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Writing a helper function to format the data",
+      "prompt": "Write a python function that parses the dataset into a numpy array.",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Gave me a starting structure that I refactored.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 4,
+      "task_tag": "Task 1.1",
+      "code_used_verbatim": false
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "Why is my import statement failing to locate the module?",
+      "why_important": "Pointed out I was running the script from the wrong directory."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 2,
+      "prompt": "What is the best way to handle the requirements in Task 1.1?",
+      "why_important": "Clarified what was missing from my understanding."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 3,
+      "prompt": "Can you explain why this calculation might be failing with NaNs?",
+      "why_important": "Explained the underlying math better than before."
+    },
+    {
+      "rank": 4,
+      "interaction_id": 4,
+      "prompt": "Generate the scaffolding for the main class related to Task 1.1.",
+      "why_important": "Saved me 10 minutes of writing boilerplate code."
+    },
+    {
+      "rank": 5,
+      "interaction_id": 5,
+      "prompt": "How can I refactor this loop to run faster?",
+      "why_important": "Provided an alternative vectorized approach."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 1.1.",
+    "understanding_acknowledged": true,
+    "signature": "Dibyajyoti Behera",
+    "date": "2026-03-08"
+  }
+}

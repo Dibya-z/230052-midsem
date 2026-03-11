@@ -1,0 +1,88 @@
+{
+  "student_metadata": {
+    "name": "Dibyajyoti Behera",
+    "roll_number": "230052",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part B",
+    "submission_date": "2026-03-08"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "provider": "OpenAI"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-08",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Checking if the results match the expected output",
+      "prompt": "Does the output array shape match what is expected for Scikit-Learn?",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Explained broadcasting rules in numpy.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 5,
+      "task_tag": "Task 3.1",
+      "code_used_verbatim": false
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-08",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Optimizing a specific block of code for performance",
+      "prompt": "How can I refactor this loop to run faster?",
+      "llm_response_used": "Partially",
+      "how_it_helped": "Provided an alternative vectorized approach.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 5,
+      "task_tag": "Task 3.1",
+      "code_used_verbatim": false
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-08",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5.2",
+      "purpose": "Writing a helper function to format the data",
+      "prompt": "Write a python function that parses the dataset into a numpy array.",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Gave me a starting structure that I refactored.",
+      "student_verification": "I executed the code to verify it works correctly in my context.",
+      "confidence_level": 5,
+      "task_tag": "Task 3.1",
+      "code_used_verbatim": true,
+      "student_modification": "I wrapped the logic in a try-except block."
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "Does the output array shape match what is expected for Scikit-Learn?",
+      "why_important": "Explained broadcasting rules in numpy."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 2,
+      "prompt": "How can I refactor this loop to run faster?",
+      "why_important": "Provided an alternative vectorized approach."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 3,
+      "prompt": "Write a python function that parses the dataset into a numpy array.",
+      "why_important": "Gave me a starting structure that I refactored."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 3.1.",
+    "understanding_acknowledged": true,
+    "signature": "Dibyajyoti Behera",
+    "date": "2026-03-08"
+  }
+}
